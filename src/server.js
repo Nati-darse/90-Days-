@@ -29,7 +29,8 @@ app.get("/profile-test", async (req, res) => {
 
     if (authError) {
       return res.json({ authError });
-    }
+    } 
+    //comment 
 
     const accessToken = authData.session.access_token;
 
